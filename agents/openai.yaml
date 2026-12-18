@@ -1,0 +1,3 @@
+interface:
+  display_name: "Developer Amnesia"
+  short_description: "Reconstruct abandoned work from repo evidence"
